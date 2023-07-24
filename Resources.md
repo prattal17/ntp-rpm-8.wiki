@@ -6,4 +6,4 @@ https://stackoverflow.com/questions/58497037/error-with-failed-to-set-locale-def
 
 https://unix.stackexchange.com/questions/551312/console-browser-for-centos-8
 
-https://stackoverflow.com/questions/13812185/how-to-recompile-with-fpic
+./configure --enable-shared : https://stackoverflow.com/questions/13812185/how-to-recompile-with-fpic
