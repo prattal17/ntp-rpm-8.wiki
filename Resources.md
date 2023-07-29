@@ -15,5 +15,6 @@ This is to solve the error "recompile with -fPIC". The solution is to add --enab
 
 Added --prefix=$RPM_BUILD_ROOT to the ./configure line of the spec file to put the configuration and build files in the $RPM_BUILD_ROOT folder because later steps will be looking for files to be in this folder. I read how to do this in the INSTALL file of the ntp source code directory. 
 
-This is the command you have to run in order for the rpm to build successfully. I haven't yet figured out why it doesnt build without this. QA_SKIP_BUILD_ROOT=1 rpmbuild -ba ~/rpmbuild/SPECS/ntp.spec
+This is the command you have to run in order for the rpm to build successfully. I haven't yet figured out why it doesn't build without this.
+ QA_SKIP_BUILD_ROOT=1 rpmbuild -ba ~/rpmbuild/SPECS/ntp.spec
 https://adam.younglogic.com/2010/05/found-buildroot-in-installed-files-aborting/
